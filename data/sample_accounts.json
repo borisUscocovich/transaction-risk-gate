@@ -1,0 +1,31 @@
+[
+  {
+    "account_id": "acct_1001",
+    "daily_limit": 1000.0,
+    "daily_total": 250.0,
+    "max_transaction_amount": 500.0,
+    "consecutive_incidents": 0
+  },
+  {
+    "account_id": "acct_1002",
+    "daily_limit": 750.0,
+    "daily_total": 700.0,
+    "max_transaction_amount": 300.0,
+    "consecutive_incidents": 0
+  },
+  {
+    "account_id": "acct_1003",
+    "daily_limit": 2000.0,
+    "daily_total": 100.0,
+    "max_transaction_amount": 1000.0,
+    "consecutive_incidents": 3
+  },
+  {
+    "account_id": "acct_1004",
+    "daily_limit": 1500.0,
+    "daily_total": 200.0,
+    "max_transaction_amount": 800.0,
+    "consecutive_incidents": 1
+  }
+]
+

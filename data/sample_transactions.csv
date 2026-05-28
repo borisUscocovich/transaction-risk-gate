@@ -1,0 +1,9 @@
+transaction_id,account_id,amount,category
+txn_0001,acct_1001,125.50,retail
+txn_0002,acct_1001,650.00,electronics
+txn_0003,acct_1002,100.00,travel
+txn_0004,acct_1003,50.00,retail
+txn_0005,acct_1004,-25.00,refund_error
+txn_0006,,42.00,missing_account
+txn_0007,acct_1004,250.00,services
+
